@@ -18,6 +18,42 @@ public class basicArray {
         return false;
     }
 
+    public static void minElement(int matrix[][]) {
+
+        int min = Integer.MAX_VALUE;
+
+        for (int i = 0; i < matrix.length; i++) {
+            for (int j = 0; j < matrix[0].length; j++) {
+
+                if (matrix[i][j] < min) {
+                    min = matrix[i][j];
+                }
+
+            }
+        }
+
+        System.out.println("The min element is " + min);
+
+    }
+
+    public static void maxElement(int matrix[][]) {
+
+        int min = Integer.MIN_VALUE;
+
+        for (int i = 0; i < matrix.length; i++) {
+            for (int j = 0; j < matrix[0].length; j++) {
+
+                if (matrix[i][j] > min) {
+                    min = matrix[i][j];
+                }
+
+            }
+        }
+
+        System.out.println("The min element is " + min);
+
+    }
+
     public static void main(String args[]) {
 
         int matrix[][] = new int[3][3];
@@ -43,6 +79,8 @@ public class basicArray {
         }
 
         search(matrix, 5);
+        minElement(matrix);
+        maxElement(matrix);
 
         Scn.close();
     }
